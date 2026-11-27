@@ -546,6 +546,15 @@ textarea { resize: vertical; min-height: 100px; }
 .form-status[data-state='success'] { color: var(--ok); }
 .form-status[data-state='error'] { color: var(--err); }
 
+/* ─── legal pages ─── */
+.legal { padding-top: clamp(48px, 6vw, 80px); padding-bottom: 0; }
+.legal h2 { font-size: var(--size-h3); margin: 48px 0 16px; }
+.legal h2:first-child { margin-top: 0; }
+.legal ul { padding-left: 20px; margin: 0 0 1em; }
+.legal li { margin-bottom: 8px; }
+.legal a, .footer-bottom a { text-decoration: underline; }
+.legal a:hover, .footer-bottom a:hover { color: var(--brass); }
+
 /* ─── responsive ─── */
 @media (max-width: 1024px) {
   .listings-strip, .listings-grid, .offices, .services-strip, .services-grid { grid-template-columns: 1fr 1fr; }
